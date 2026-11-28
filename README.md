@@ -14,6 +14,7 @@ Selenium ve Cucumber testleri için [SauceDemo](https://www.saucedemo.com/) seç
 8. Posta kodu boş bırakılınca siparişe devam edilemez.
 
 ## Çalıştırma ve rapor
+Gereksinimler: Java 17, Maven ve Google Chrome. Chrome sürücüsünü WebDriverManager kendisi indirir.
 
 - `mvn test` komutuyla Chrome açılır.
 - `mvn test -Dheadless=true` komutuyla Chrome görünmeden çalışır.
